@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Someone Special 🌸</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --bg:#fff5f7;
+    --card:#ffffff;
+    --pink:#ff6f91;
+    --pink2:#ffb6c1;
+    --text:#5a4650;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Quicksand',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    padding:40px 20px;
+    background:var(--bg);
+    overflow-x:hidden;
+    color:var(--text);
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle,#ffd9e2 2px,transparent 2px);
+    background-size:40px 40px;
+    animation:bgMove 15s linear infinite;
+    z-index:-2;
+}
+
+@keyframes bgMove{
+    from{transform:translateY(0);}
+    to{transform:translateY(-40px);}
+}
+
+.hero{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.hero h1{
+    font-size:3rem;
+    color:var(--pink);
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1.1rem;
+}
+
+.bento{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    border:3px solid #ffe0e8;
+    border-radius:30px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(255,182,193,.25);
+    transition:.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+    border-color:var(--pink);
+}
+
+.card::after{
+    content:"✨";
+    position:absolute;
+    top:15px;
+    right:20px;
+    animation:sparkle 2s infinite;
+}
+
+@keyframes sparkle{
+    50%{
+        transform:scale(1.4);
+    }
+}
+
+.span2{
+    grid-column:span 2;
+}
+
+.span3{
+    grid-column:span 3;
+}
+
+.tag{
+    display:inline-block;
+    background:#fff0f4;
+    color:var(--pink);
+    padding:8px 16px;
+    border-radius:30px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+h2{
+    margin-bottom:12px;
+}
+
+.list{
+    list-style:none;
+    margin-top:15px;
+}
+
+.list li{
+    padding:12px;
+    background:#fff9fb;
+    border-radius:15px;
+    margin-bottom:10px;
+    border:1px dashed #ffd0dc;
+}
+
+.quote{
+    font-size:1.1rem;
+    line-height:1.8;
+}
+
+.footer{
+    text-align:center;
+    margin-top:35px;
+    font-size:1rem;
+}
+
+.heart{
+    position:fixed;
+    bottom:-50px;
+    font-size:25px;
+    animation:float 10s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+@media(max-width:850px){
+    .bento{
+        grid-template-columns:1fr;
+    }
+
+    .span2,
+    .span3{
+        grid-column:span 1;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="heart" style="left:10%">💖</div>
+<div class="heart" style="left:25%;animation-delay:2s;">🌸</div>
+<div class="heart" style="left:40%;animation-delay:4s;">💕</div>
+<div class="heart" style="left:60%;animation-delay:1s;">💖</div>
+<div class="heart" style="left:75%;animation-delay:3s;">🌷</div>
+<div class="heart" style="left:90%;animation-delay:5s;">💞</div>
+
+<section class="hero">
+    <h1>💖 For Someone Special 💖</h1>
+    <p>Every memory with you becomes a beautiful story 🌸</p>
+</section>
+
+<main class="bento">
+
+    <div class="card span2">
+        <div class="tag">💌 Love Mailbox</div>
+        <h2>Welcome</h2>
+        <p class="quote">
+            This little space is filled with smiles,
+            sweet memories and beautiful moments.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>☁️ Comfort Zone</h2>
+        <p>
+            Stay happy, stay strong and keep smiling every day.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🌸 Cute Notes</h2>
+        <ul class="list">
+            <li>✨ Keep smiling</li>
+            <li>🌷 Stay positive</li>
+            <li>💖 Believe in yourself</li>
+        </ul>
+    </div>
+
+    <div class="card span2">
+        <h2>📸 Memory Corner</h2>
+        <p>
+            Add your favourite photos here and create a beautiful gallery
+            of unforgettable moments.
+        </p>
+    </div>
+
+    <div class="card span3">
+        <h2>💖 Adorable Archives</h2>
+        <ul class="list">
+            <li>✨ Sweet Memories</li>
+            <li>🌸 Happy Thoughts</li>
+            <li>💕 Favourite Moments</li>
+            <li>🎀 Special Days</li>
+            <li>🌷 Future Dreams</li>
+        </ul>
+    </div>
+
+</main>
+
+<div class="footer">
+    Made with 💖 and lots of smiles 🌸
+</div>
+
+</body>
+</html>
